@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "323835480264",
+    "project_id": "studyjam-4",
+    "storage_bucket": "studyjam-4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323835480264:android:8fa96970e3c1261ea87dfd",
+        "android_client_info": {
+          "package_name": "com.example.studyjam_4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBK_I81YVzH5U9FNQzSuXKBLV4WBb-Qmjs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
